@@ -1,0 +1,2 @@
+# KB18918_WebDatePicker_DropDownCalendar
+WebDatePicker – クリックしてもカレンダーがポップアップしない
